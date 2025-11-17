@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:rotationX="0"
+    android:rotationY="0"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/question1"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#00BCD4"
+        android:gravity="center"
+        android:text="Qui est le 44e president de l'Amerique ?"
+        android:textColor="#ff0"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/reponse1"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:background="#00B050"
+        android:gravity="center"
+        android:text="Barak Obama ?"
+        android:textColor="#ff0"
+        android:textSize="22sp" />
+</androidx.constraintlayout.widget.ConstraintLayout>
